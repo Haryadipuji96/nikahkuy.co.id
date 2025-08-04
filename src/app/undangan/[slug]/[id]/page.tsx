@@ -1,37 +1,26 @@
+import { FC } from "react";
 import Diamond from "@/templates/diamond";
 import Elegant from "@/templates/elegant";
 import Classic from "@/templates/classic";
-import { type FC } from "react";
 
-// Fungsi generate static path (opsional digunakan jika pakai static rendering)
-export async function generateStaticParams() {
-  return [
-    { slug: "diamond", id: "abc" },
-    { slug: "elegant", id: "xyz" },
-    { slug: "classic", id: "123" },
-  ];
-}
-
-// Interface props halaman
-interface UndanganPageProps {
+interface PageProps {
   params: {
     slug: string;
     id: string;
   };
+  searchParams?: { [key: string]: string | string[] | undefined };
 }
 
-// Mapping slug ke komponen template
 const templates: Record<string, FC<{ id: string }>> = {
   diamond: Diamond,
   elegant: Elegant,
   classic: Classic,
 };
 
-// Komponen halaman utama
-const UndanganPage = ({ params }: UndanganPageProps) => {
+const Page: FC<PageProps> = ({ params }) => {
   const { slug, id } = params;
 
-  const TemplateComponent = templates[slug];  
+  const TemplateComponent = templates[slug];
 
   if (!TemplateComponent) {
     return (
@@ -45,4 +34,4 @@ const UndanganPage = ({ params }: UndanganPageProps) => {
   return <TemplateComponent id={id} />;
 };
 
-export default UndanganPage;
+export default Page;

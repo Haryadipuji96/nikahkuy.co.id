@@ -14,15 +14,21 @@ export default function CoverPage() {
 
   return (
     <div className="min-h-screen w-full flex items-center justify-center relative overflow-hidden px-4 sm:px-6">
-      {/* Background image pakai <Image fill /> */}
-      <Image
-  src="/images/pernikahan.jpg"
-  alt="Pernikahan"
-  fill
-  priority
-  className="object-cover"
-/>
-
+      {/* Container untuk gambar dengan aspect ratio yang jelas */}
+      <div className="absolute inset-0 w-full h-full">
+        <Image
+          src="/images/pernikahan.jpg"
+          alt="Pernikahan"
+          fill
+          priority
+          quality={85}
+          sizes="100vw"
+          className="object-cover"
+          style={{
+            objectPosition: 'center center'
+          }}
+        />
+      </div>
 
       {/* Overlay */}
       <div className="absolute inset-0 bg-black/30 z-10"></div>
