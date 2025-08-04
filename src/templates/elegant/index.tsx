@@ -49,7 +49,7 @@ export default function Template2({ id }: { id: string }) {
     }, 1000);
 
     return () => clearInterval(timer);
-  }, []);
+  }, [targetDate]);
 
   return (
     <div className="min-h-screen bg-[#f5f0ea] text-gray-900 font-serif relative overflow-hidden">

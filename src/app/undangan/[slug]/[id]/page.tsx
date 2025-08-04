@@ -3,23 +3,24 @@ import Diamond from "@/templates/diamond";
 import Elegant from "@/templates/elegant";
 import Classic from "@/templates/classic";
 
+type TemplateSlug = "diamond" | "elegant" | "classic";
+
 interface PageProps {
   params: {
-    slug: string;
+    slug: TemplateSlug;
     id: string;
   };
   searchParams?: { [key: string]: string | string[] | undefined };
 }
 
-const templates: Record<string, FC<{ id: string }>> = {
+const templates: Record<TemplateSlug, FC<{ id: string }>> = {
   diamond: Diamond,
   elegant: Elegant,
   classic: Classic,
 };
 
-const Page: FC<PageProps> = ({ params }) => {
+export default function Page({ params }: PageProps) {
   const { slug, id } = params;
-
   const TemplateComponent = templates[slug];
 
   if (!TemplateComponent) {
@@ -32,6 +33,4 @@ const Page: FC<PageProps> = ({ params }) => {
   }
 
   return <TemplateComponent id={id} />;
-};
-
-export default Page;
+}

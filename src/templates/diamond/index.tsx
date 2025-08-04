@@ -141,14 +141,13 @@ export default function Template1({ id }: { id: string }) {
           animate={{ scale: 1, opacity: 1 }}
           transition={{ delay: 0.8 }}
         >
-         <Image
-  src="/images/demo/prewedingDiamond4.jpg"
-  alt="Pasangan"
-  width={500}
-  height={500}
-  className="rounded-lg w-full h-auto shadow-xl"
-  priority
-/>
+         <Image 
+    src="/images/demo/prewedingDiamond1.jpg" 
+    alt="Galeri 1" 
+    width={300}
+    height={300}
+    className="rounded-lg w-full h-auto object-cover aspect-square"
+  />
 
         </motion.div>
 
@@ -228,9 +227,27 @@ export default function Template1({ id }: { id: string }) {
         >
           <h2 className="text-xl sm:text-2xl font-semibold mb-4">Galeri Momen Kami</h2>
           <div className="grid grid-cols-2 sm:grid-cols-3 gap-2 sm:gap-4">
-            <img src="/images/demo/prewedingDiamond1.jpg" alt="Galeri 1" className="rounded-lg w-full h-auto object-cover aspect-square" />
-            <img src="/images/demo/prewedingDiamond2.jpg" alt="Galeri 2" className="rounded-lg w-full h-auto object-cover aspect-square" />
-            <img src="/images/demo/prewedingDiamond3.jpg" alt="Galeri 3" className="rounded-lg w-full h-auto object-cover aspect-square" />
+           <Image 
+  src="/images/demo/prewedingDiamond1.jpg" 
+  alt="Galeri 1" 
+  width={300}
+  height={300}
+  className="rounded-lg w-full h-auto object-cover aspect-square"
+/>
+            <Image 
+  src="/images/demo/prewedingDiamond1.jpg" 
+  alt="Galeri 1" 
+  width={300}
+  height={300}
+  className="rounded-lg w-full h-auto object-cover aspect-square"
+/>
+           <Image 
+  src="/images/demo/prewedingDiamond1.jpg" 
+  alt="Galeri 1" 
+  width={300}
+  height={300}
+  className="rounded-lg w-full h-auto object-cover aspect-square"
+/>
           </div>
         </motion.div>
 
