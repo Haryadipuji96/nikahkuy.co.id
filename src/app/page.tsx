@@ -8,6 +8,7 @@ import AOS from 'aos';
 import 'aos/dist/aos.css';
 
 
+
 const templates = [
   {
     slug: 'diamond',
@@ -40,7 +41,7 @@ export default function HomePage() {
   }, []);
 
   return (
-    <main className="space-y-24 md:space-y-32">
+    <main className="space-y-24 md:space-y-32 scroll-smooth">
 
       {/* HERO SECTION */}
       <section id="beranda" className="relative bg-rose-50 py-16 md:py-28 overflow-hidden">

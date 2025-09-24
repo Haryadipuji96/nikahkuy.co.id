@@ -13,7 +13,7 @@ export default function Layout({
       {/* Background transparan */}
       <div className="absolute inset-0 -z-10">
         <Image
-  src="/pernikahan.jpg"
+  src="/images/pernikahan.jpg"
   alt="Background Pernikahan"
   fill
   quality={100}

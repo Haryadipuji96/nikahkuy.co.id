@@ -58,10 +58,11 @@ export default function Template2({ id }: { id: string }) {
 
       <div className="relative z-10 max-w-4xl mx-auto py-8 sm:py-12 px-4 sm:px-6 text-center">
         {/* Judul dan Nama Pasangan */}
-        <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-[#7a3e1d] mb-2 font-[Cinzel] tracking-wide">
-          ꦲꦶꦢꦶꦪꦤ꧀ꦠꦸ
-        </h1>
-        <p className="text-xl sm:text-2xl mb-4 sm:mb-6 text-[#a65b2a]">Sinta & Joko</p>
+        <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold text-[#7a3e1d] drop-shadow-lg mb-4 font-[Cinzel_Decorative] tracking-widest">
+  Sinta ❤ Joko
+</h1>
+
+        
         <p className="text-xs sm:text-sm text-gray-500 mb-4">ID Undangan: {id}</p>
 
         {/* Kutipan Ayat */}
